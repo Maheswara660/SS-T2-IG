@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/tech_card_bg"
+    android:padding="16dp"
+    android:gravity="center"
+    android:layout_margin="4dp">
+
+    <!-- Thumbnail ImageView (Centered icon) -->
+    <ImageView
+        android:id="@+id/item_image"
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:scaleType="fitCenter"
+        android:contentDescription="Gallery Image"
+        android:tint="@color/cyber_cyan"
+        android:layout_marginBottom="12dp" />
+
+    <!-- File Name TextView below icon -->
+    <TextView
+        android:id="@+id/item_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/text_primary"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:fontFamily="monospace"
+        android:gravity="center" />
+
+</LinearLayout>

@@ -1,0 +1,38 @@
+# Gradle files
+.gradle/
+build/
+/*/build/
+
+# Local configuration files
+local.properties
+.device/
+
+# Android Studio / IntelliJ files
+.idea/
+*.iml
+*.ipr
+*.iws
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+.kotlin/
+.vscode/
+
+# Built artifacts
+*.apk
+*.aar
+*.ap_
+*.dex
+*.class
+
+# Log files
+*.log
+/captures/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.lock
